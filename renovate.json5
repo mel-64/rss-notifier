@@ -1,4 +1,4 @@
 {
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",m
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": ["local>melody/renovate-config:default.json5"]
 }
